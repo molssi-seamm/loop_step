@@ -209,6 +209,26 @@ class LoopParameters(seamm.Parameters):
                 "so that a resume runs the failed iterations again."
             ),
         },
+        "iteration files": {
+            # What becomes of the files, not what is computed: it can be changed for
+            # a resume without the flowchart counting as changed
+            "resource": True,
+            "default": "keep",
+            "kind": "enumeration",
+            "default_units": "",
+            "enumeration": ("keep", "archive when the job ends"),
+            "format_string": "s",
+            "description": "Iteration files:",
+            "help_text": (
+                "What to do with the iterations' folders. Archiving packs those of "
+                "the iterations that succeeded into one file in the loop's folder, "
+                "seamm_iterations.zip, when the job ends successfully; failed "
+                "iterations stay as they are. The Dashboard, 'job://' references and "
+                "resuming a job work with the archived files as if they were still "
+                "in their folders. Use it for loops with many iterations, which "
+                "otherwise leave thousands of small files."
+            ),
+        },
         # Parallel iterations (phase 6 of the parallel-execution campaign)
         "parallel": {
             "default": "no",
