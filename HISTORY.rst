@@ -1,6 +1,18 @@
 =======
 History
 =======
+2026.12.30 -- Archive the iterations' files when the job ends
+    * The new option "Iteration files" can be set to "archive when the job ends": the
+      folders of the iterations that succeeded are then packed into one file in the
+      loop's folder, ``seamm_iterations.zip``, when the job ends successfully. Failed
+      iterations stay as they are. The Dashboard, ``job://`` references and resuming
+      show and use the archived files as if they were still in their folders. The
+      default is still to keep the folders.
+    * An iteration of a parallel loop that was killed, e.g. out of memory, now has a
+      ``stderr.out`` saying so, like other failed iterations. When a failed iteration
+      is resumed, what its ``stderr.out`` said is moved to
+      ``stderr_before_resume.out``.
+
 2026.11.23 -- Bugfix: a step that stopped without an error ended the loop quietly
     * A step in the loop body that stopped without raising an error (returning
       nothing, as the MOPAC step did when its calculation failed) ended the whole

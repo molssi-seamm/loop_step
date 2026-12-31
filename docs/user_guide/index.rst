@@ -40,6 +40,40 @@ of the loop, and resuming it, once the cause is fixed, runs the loop again (in
 parallel, the failed iterations, each from where it failed). A loop with no
 iterations at all is done.
 
+Iteration files
+===============
+Each iteration leaves a folder with the files of its steps, so a loop with thousands
+of iterations leaves hundreds of thousands of small files, which slows down copying,
+backing up and browsing the job. "Iteration files" says what becomes of them:
+
+keep
+   The folders stay as they are (the default).
+archive when the job ends
+   When the job ends successfully, the folders of the iterations that succeeded are
+   packed into one file in the loop's folder, ``seamm_iterations.zip``, typically a
+   third of the size. The folders are deleted only once the zip has been checked
+   against them.
+
+The archived files are used as before: the Dashboard shows them in their folders,
+other jobs can read them with ``job://`` references, and resuming the job or running
+it again restores them first. On the command line, ``seamm-job-files ls``, ``cat`` and
+``extract`` read them, and ``seamm-manager unarchive-job`` restores the folders.
+
+- It is done after the last step of the flowchart, not when the loop ends, because
+  the steps after a loop may read its files: the analysis of a set of MD runs, for
+  instance. Until then the files take their usual space, plus that of the zip while it
+  is written. Packing takes time too: about four minutes for a quarter of a million
+  files, which a job's time limit in a queue should allow for.
+- Failed iterations stay as folders, with the error in ``stderr.out``.
+- A job that fails or is killed is not archived, so that it can be looked at and
+  resumed; it is archived when the resumed job ends.
+- In nested loops, an iteration is archived whole, with the loops inside it, so it is
+  enough to set it for the outermost loop. If only the inner loop is archived, there
+  is one zip for each iteration of the outer one.
+- The setting can be changed before resuming a job.
+
+Jobs that have already run can be archived with ``seamm-manager archive-jobs``.
+
 Restarting
 ==========
 A job stopped part way through a loop (killed, out of time) resumes in the
@@ -176,7 +210,7 @@ own checkpoints. An iteration whose evaluator was killed while the job ran on
 
 The settings above that say only how the iterations run -- iterations at once,
 cores, memory and time per iteration, where the calculations run, how many
-may be queued, and rerunning failed iterations -- can be changed before resuming, e.g. to give the iterations more cores. Changing any
+may be queued, and rerunning failed iterations -- and "Iteration files" can be changed before resuming, e.g. to give the iterations more cores. Changing any
 other setting stops the resume: nothing is run, and ``job.out`` says why. A job
 checkpointed before seamm 2026.10.22 resumes only with these settings as they
 were, except that cores per iteration 1, the default then, may be set to

@@ -46,7 +46,14 @@ MAX_RETRIES = 2
 #: read. A parallel loop appends each iteration's records, in iteration order, as a
 #: serial loop leaves them; the records of a skipped iteration, whose directory is
 #: removed, are dropped in both.
-APPENDED_VARIABLES = ("_md_runs",)
+#: ``_loops_to_archive``: see ARCHIVE_VARIABLE.
+APPENDED_VARIABLES = ("_md_runs", "_loops_to_archive")
+
+#: The workspace variable listing the loops whose iterations are archived when the
+#: job ends, as folders relative to the job's directory. seamm_exec does it then,
+#: when no step can need the iterations' files any more: analysis steps, for
+#: instance, read the MD runs of a loop before them from its iterations' folders.
+ARCHIVE_VARIABLE = "_loops_to_archive"
 
 
 #: The structure handling that writes a step's structure over the current
@@ -376,6 +383,11 @@ class Loop(seamm.Node):
         else:
             subtext = "Loop type defined by {type}\n"
         subtext += "\n" + self._errors_description(P)
+        if "archive" in str(P.get("iteration files", "keep")):
+            subtext += (
+                "When the job ends successfully, the folders of the iterations that "
+                "succeeded are packed into one zip file, seamm_iterations.zip.\n"
+            )
 
         text += self.header + "\n" + __(subtext, **P, indent=4 * " ").__str__()
 
@@ -472,7 +484,19 @@ class Loop(seamm.Node):
             if out_handler is not None:
                 out_handler.setLevel(out_level)
 
+        if "archive" in str(P["iteration files"]):
+            self._archive_when_job_ends()
+
         return self.exit_node()
+
+    def _archive_when_job_ends(self):
+        """Ask for this loop's iterations to be archived when the job ends."""
+        folder = os.path.relpath(self.directory, self.flowchart.root_directory)
+        folders = []
+        if self.variable_exists(ARCHIVE_VARIABLE):
+            folders = list(self.get_variable(ARCHIVE_VARIABLE))
+        if folder not in folders:
+            self.set_variable(ARCHIVE_VARIABLE, [*folders, folder])
 
     # ------------------------------------------------------------------
     # Setting the loop and its iterations up
@@ -790,6 +814,19 @@ class Loop(seamm.Node):
         self._file_handler.setFormatter(formatter)
         job.addHandler(self._file_handler)
 
+    @staticmethod
+    def _clear_failure(iter_dir, keep):
+        """An iteration that failed before and runs again is no longer a failed one,
+        which its stderr.out would say: archiving would leave it out. Resuming it,
+        what it said is kept under another name."""
+        path = iter_dir / "stderr.out"
+        if not path.exists():
+            return
+        if keep:
+            with open(iter_dir / "stderr_before_resume.out", "a") as fd:
+                fd.write(path.read_text(errors="replace"))
+        path.unlink()
+
     def _close_iteration_output(self):
         if self._file_handler is not None:
             self._file_handler.close()
@@ -873,6 +910,7 @@ class Loop(seamm.Node):
 
                 iter_dir = self.working_path
                 iter_dir.mkdir(parents=True, exist_ok=True)
+                self._clear_failure(iter_dir, keep=resuming_iteration)
                 self._open_iteration_output(iter_dir, keep=resuming_iteration)
 
             # Run through the steps in the loop body
@@ -1412,6 +1450,12 @@ class Loop(seamm.Node):
                 f"Caught exception in loop iteration {name} ({reason}); see "
                 f"{evaluator / 'job.out'}."
             )
+            # What marks an iteration as failed. One that stopped with an error has
+            # written it, but not one that was killed, e.g. out of memory.
+            if iter_dir.is_dir() and not (iter_dir / "stderr.out").exists():
+                (iter_dir / "stderr.out").write_text(
+                    f"The iteration stopped before it ended ({reason}).\n"
+                )
             if "stop" in P["errors"]:
                 # The job fails here; a resume runs the iteration again
                 return (k, "raise")

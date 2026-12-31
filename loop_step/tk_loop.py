@@ -160,6 +160,7 @@ class TkLoop(seamm.TkNode):
             self[widget].combobox.bind("<FocusOut>", self.reset_dialog)
 
         self["errors"].combobox.config(state="readonly")
+        self["iteration files"].combobox.config(state="readonly")
 
         # Parallel iterations: their settings only when asked for
         self["parallel"].combobox.bind("<<ComboboxSelected>>", self.reset_dialog)
@@ -256,6 +257,8 @@ class TkLoop(seamm.TkNode):
         else:
             raise RuntimeError("Don't recognize the loop_type {}".format(loop_type))
         self["errors"].grid(row=row, column=0, columnspan=4, sticky=tk.W)
+        row += 1
+        self["iteration files"].grid(row=row, column=0, columnspan=4, sticky=tk.W)
         row += 1
         self["parallel"].grid(row=row, column=0, columnspan=4, sticky=tk.W)
         row += 1

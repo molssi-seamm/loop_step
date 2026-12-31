@@ -50,6 +50,7 @@ def test_dialog_layouts(tk_node):
             tk_node.reset_dialog()
             shown = [tk_node[k].grid_info() != {} for k in PARALLEL_PARAMETERS]
             assert tk_node["parallel"].grid_info() != {}
+            assert tk_node["iteration files"].grid_info() != {}
             if parallel == "yes":
                 assert all(shown), loop_type
             else:

@@ -52,6 +52,7 @@ def test_resource_parameters_are_marked():
         "time per iteration",
         "iterations at once",
         "placement",
+        "iteration files",
     ):
         assert P[key]._data.get("resource") is True, key
     assert P["cores per iteration"].default == "automatic"
