@@ -6,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>loop_step.loop &#8212; SEAMM Loop Plug-in 2026.11.23 documentation</title>
+    <title>loop_step.loop &#8212; SEAMM Loop Plug-in 2026.12.30 documentation</title>
   
   
   
@@ -24,20 +24,20 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  
+  <link href="../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=c224919a" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  
+  <script defer src="../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -47,7 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-PQXXTJ2');</script>
 <!-- End Google Tag Manager -->
 
-    <script src="../../_static/documentation_options.js?v=bd31c218"></script>
+    <script src="../../_static/documentation_options.js?v=d94cdc18"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="2026.11.23" />
+  <meta name="docsearch:version" content="2026.12.30" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -83,7 +83,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
@@ -98,7 +99,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -227,10 +228,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -283,10 +284,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -534,7 +535,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="c1">#: read. A parallel loop appends each iteration's records, in iteration order, as a</span>
 <span class="c1">#: serial loop leaves them; the records of a skipped iteration, whose directory is</span>
 <span class="c1">#: removed, are dropped in both.</span>
-<span class="n">APPENDED_VARIABLES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"_md_runs"</span><span class="p">,)</span>
+<span class="c1">#: ``_loops_to_archive``: see ARCHIVE_VARIABLE.</span>
+<span class="n">APPENDED_VARIABLES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"_md_runs"</span><span class="p">,</span> <span class="s2">"_loops_to_archive"</span><span class="p">)</span>
+
+<span class="c1">#: The workspace variable listing the loops whose iterations are archived when the</span>
+<span class="c1">#: job ends, as folders relative to the job's directory. seamm_exec does it then,</span>
+<span class="c1">#: when no step can need the iterations' files any more: analysis steps, for</span>
+<span class="c1">#: instance, read the MD runs of a loop before them from its iterations' folders.</span>
+<span class="n">ARCHIVE_VARIABLE</span> <span class="o">=</span> <span class="s2">"_loops_to_archive"</span>
 
 
 <span class="c1">#: The structure handling that writes a step's structure over the current</span>
@@ -892,6 +900,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="k">else</span><span class="p">:</span>
             <span class="n">subtext</span> <span class="o">=</span> <span class="s2">"Loop type defined by </span><span class="si">{type}</span><span class="se">\n</span><span class="s2">"</span>
         <span class="n">subtext</span> <span class="o">+=</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">_errors_description</span><span class="p">(</span><span class="n">P</span><span class="p">)</span>
+        <span class="k">if</span> <span class="s2">"archive"</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">P</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"iteration files"</span><span class="p">,</span> <span class="s2">"keep"</span><span class="p">)):</span>
+            <span class="n">subtext</span> <span class="o">+=</span> <span class="p">(</span>
+                <span class="s2">"When the job ends successfully, the folders of the iterations that "</span>
+                <span class="s2">"succeeded are packed into one zip file, seamm_iterations.zip.</span><span class="se">\n</span><span class="s2">"</span>
+            <span class="p">)</span>
 
         <span class="n">text</span> <span class="o">+=</span> <span class="bp">self</span><span class="o">.</span><span class="n">header</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="n">__</span><span class="p">(</span><span class="n">subtext</span><span class="p">,</span> <span class="o">**</span><span class="n">P</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">4</span> <span class="o">*</span> <span class="s2">" "</span><span class="p">)</span><span class="o">.</span><span class="fm">__str__</span><span class="p">()</span>
 
@@ -991,8 +1004,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <span class="k">if</span> <span class="n">out_handler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">out_handler</span><span class="o">.</span><span class="n">setLevel</span><span class="p">(</span><span class="n">out_level</span><span class="p">)</span>
 
+        <span class="k">if</span> <span class="s2">"archive"</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">P</span><span class="p">[</span><span class="s2">"iteration files"</span><span class="p">]):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_archive_when_job_ends</span><span class="p">()</span>
+
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">exit_node</span><span class="p">()</span></div>
 
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_archive_when_job_ends</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Ask for this loop's iterations to be archived when the job ends."""</span>
+        <span class="n">folder</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">relpath</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">directory</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">flowchart</span><span class="o">.</span><span class="n">root_directory</span><span class="p">)</span>
+        <span class="n">folders</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">variable_exists</span><span class="p">(</span><span class="n">ARCHIVE_VARIABLE</span><span class="p">):</span>
+            <span class="n">folders</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">get_variable</span><span class="p">(</span><span class="n">ARCHIVE_VARIABLE</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">folder</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">folders</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">set_variable</span><span class="p">(</span><span class="n">ARCHIVE_VARIABLE</span><span class="p">,</span> <span class="p">[</span><span class="o">*</span><span class="n">folders</span><span class="p">,</span> <span class="n">folder</span><span class="p">])</span>
 
     <span class="c1"># ------------------------------------------------------------------</span>
     <span class="c1"># Setting the loop and its iterations up</span>
@@ -1310,6 +1335,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="bp">self</span><span class="o">.</span><span class="n">_file_handler</span><span class="o">.</span><span class="n">setFormatter</span><span class="p">(</span><span class="n">formatter</span><span class="p">)</span>
         <span class="n">job</span><span class="o">.</span><span class="n">addHandler</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_file_handler</span><span class="p">)</span>
 
+    <span class="nd">@staticmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">_clear_failure</span><span class="p">(</span><span class="n">iter_dir</span><span class="p">,</span> <span class="n">keep</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""An iteration that failed before and runs again is no longer a failed one,</span>
+<span class="sd">        which its stderr.out would say: archiving would leave it out. Resuming it,</span>
+<span class="sd">        what it said is kept under another name."""</span>
+        <span class="n">path</span> <span class="o">=</span> <span class="n">iter_dir</span> <span class="o">/</span> <span class="s2">"stderr.out"</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+            <span class="k">return</span>
+        <span class="k">if</span> <span class="n">keep</span><span class="p">:</span>
+            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">iter_dir</span> <span class="o">/</span> <span class="s2">"stderr_before_resume.out"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">)</span> <span class="k">as</span> <span class="n">fd</span><span class="p">:</span>
+                <span class="n">fd</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">errors</span><span class="o">=</span><span class="s2">"replace"</span><span class="p">))</span>
+        <span class="n">path</span><span class="o">.</span><span class="n">unlink</span><span class="p">()</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">_close_iteration_output</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_file_handler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_file_handler</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -1393,6 +1431,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <span class="n">iter_dir</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">working_path</span>
                 <span class="n">iter_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_clear_failure</span><span class="p">(</span><span class="n">iter_dir</span><span class="p">,</span> <span class="n">keep</span><span class="o">=</span><span class="n">resuming_iteration</span><span class="p">)</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">_open_iteration_output</span><span class="p">(</span><span class="n">iter_dir</span><span class="p">,</span> <span class="n">keep</span><span class="o">=</span><span class="n">resuming_iteration</span><span class="p">)</span>
 
             <span class="c1"># Run through the steps in the loop body</span>
@@ -1932,6 +1971,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <span class="sa">f</span><span class="s2">"Caught exception in loop iteration </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">reason</span><span class="si">}</span><span class="s2">); see "</span>
                 <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">evaluator</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="s1">'job.out'</span><span class="si">}</span><span class="s2">."</span>
             <span class="p">)</span>
+            <span class="c1"># What marks an iteration as failed. One that stopped with an error has</span>
+            <span class="c1"># written it, but not one that was killed, e.g. out of memory.</span>
+            <span class="k">if</span> <span class="n">iter_dir</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()</span> <span class="ow">and</span> <span class="ow">not</span> <span class="p">(</span><span class="n">iter_dir</span> <span class="o">/</span> <span class="s2">"stderr.out"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+                <span class="p">(</span><span class="n">iter_dir</span> <span class="o">/</span> <span class="s2">"stderr.out"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+                    <span class="sa">f</span><span class="s2">"The iteration stopped before it ended (</span><span class="si">{</span><span class="n">reason</span><span class="si">}</span><span class="s2">).</span><span class="se">\n</span><span class="s2">"</span>
+                <span class="p">)</span>
             <span class="k">if</span> <span class="s2">"stop"</span> <span class="ow">in</span> <span class="n">P</span><span class="p">[</span><span class="s2">"errors"</span><span class="p">]:</span>
                 <span class="c1"># The job fails here; a resume runs the iteration again</span>
                 <span class="k">return</span> <span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="s2">"raise"</span><span class="p">)</span>
@@ -2427,9 +2472,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  
+  <script defer src="../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2441,7 +2486,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

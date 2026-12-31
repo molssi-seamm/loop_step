@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>User Guide &#8212; SEAMM Loop Plug-in 2026.11.23 documentation</title>
+    <title>User Guide &#8212; SEAMM Loop Plug-in 2026.12.30 documentation</title>
   
   
   
@@ -25,20 +25,20 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=c224919a" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -48,7 +48,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-PQXXTJ2');</script>
 <!-- End Google Tag Manager -->
 
-    <script src="../_static/documentation_options.js?v=bd31c218"></script>
+    <script src="../_static/documentation_options.js?v=d94cdc18"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -64,7 +64,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="2026.11.23" />
+  <meta name="docsearch:version" content="2026.12.30" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -86,7 +86,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -101,7 +102,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -230,10 +231,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -286,10 +287,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -543,6 +544,40 @@ of the loop, and resuming it, once the cause is fixed, runs the loop again (in
 parallel, the failed iterations, each from where it failed). A loop with no
 iterations at all is done.</p>
 </section>
+<section id="iteration-files">
+<h2>Iteration files<a class="headerlink" href="#iteration-files" title="Link to this heading">#</a></h2>
+<p>Each iteration leaves a folder with the files of its steps, so a loop with thousands
+of iterations leaves hundreds of thousands of small files, which slows down copying,
+backing up and browsing the job. “Iteration files” says what becomes of them:</p>
+<dl class="simple">
+<dt>keep</dt><dd><p>The folders stay as they are (the default).</p>
+</dd>
+<dt>archive when the job ends</dt><dd><p>When the job ends successfully, the folders of the iterations that succeeded are
+packed into one file in the loop’s folder, <code class="docutils literal notranslate"><span class="pre">seamm_iterations.zip</span></code>, typically a
+third of the size. The folders are deleted only once the zip has been checked
+against them.</p>
+</dd>
+</dl>
+<p>The archived files are used as before: the Dashboard shows them in their folders,
+other jobs can read them with <code class="docutils literal notranslate"><span class="pre">job://</span></code> references, and resuming the job or running
+it again restores them first. On the command line, <code class="docutils literal notranslate"><span class="pre">seamm-job-files</span> <span class="pre">ls</span></code>, <code class="docutils literal notranslate"><span class="pre">cat</span></code> and
+<code class="docutils literal notranslate"><span class="pre">extract</span></code> read them, and <code class="docutils literal notranslate"><span class="pre">seamm-manager</span> <span class="pre">unarchive-job</span></code> restores the folders.</p>
+<ul class="simple">
+<li><p>It is done after the last step of the flowchart, not when the loop ends, because
+the steps after a loop may read its files: the analysis of a set of MD runs, for
+instance. Until then the files take their usual space, plus that of the zip while it
+is written. Packing takes time too: about four minutes for a quarter of a million
+files, which a job’s time limit in a queue should allow for.</p></li>
+<li><p>Failed iterations stay as folders, with the error in <code class="docutils literal notranslate"><span class="pre">stderr.out</span></code>.</p></li>
+<li><p>A job that fails or is killed is not archived, so that it can be looked at and
+resumed; it is archived when the resumed job ends.</p></li>
+<li><p>In nested loops, an iteration is archived whole, with the loops inside it, so it is
+enough to set it for the outermost loop. If only the inner loop is archived, there
+is one zip for each iteration of the outer one.</p></li>
+<li><p>The setting can be changed before resuming a job.</p></li>
+</ul>
+<p>Jobs that have already run can be archived with <code class="docutils literal notranslate"><span class="pre">seamm-manager</span> <span class="pre">archive-jobs</span></code>.</p>
+</section>
 <section id="restarting">
 <h2>Restarting<a class="headerlink" href="#restarting" title="Link to this heading">#</a></h2>
 <p>A job stopped part way through a loop (killed, out of time) resumes in the
@@ -676,7 +711,7 @@ own checkpoints. An iteration whose evaluator was killed while the job ran on
 (out of memory, say) is run again, resuming where it was, up to twice.</p>
 <p>The settings above that say only how the iterations run – iterations at once,
 cores, memory and time per iteration, where the calculations run, how many
-may be queued, and rerunning failed iterations – can be changed before resuming, e.g. to give the iterations more cores. Changing any
+may be queued, and rerunning failed iterations – and “Iteration files” can be changed before resuming, e.g. to give the iterations more cores. Changing any
 other setting stops the resume: nothing is run, and <code class="docutils literal notranslate"><span class="pre">job.out</span></code> says why. A job
 checkpointed before seamm 2026.10.22 resumes only with these settings as they
 were, except that cores per iteration 1, the default then, may be set to
@@ -740,6 +775,7 @@ automatic.</p>
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#types-of-loops">Types of loops</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#errors">Errors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#iteration-files">Iteration files</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#restarting">Restarting</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#running-iterations-in-parallel">Running iterations in parallel</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-contract">The contract</a></li>
@@ -773,9 +809,9 @@ automatic.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -787,7 +823,7 @@ automatic.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
